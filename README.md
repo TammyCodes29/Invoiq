@@ -100,4 +100,4 @@ Building Invoiq was a deep dive into modern SaaS architecture. Key takeaways inc
 - AI Integration: Prompt engineering and handling unpredictable JSON responses from LLMs safely using Zod and strict parsing logic.
 - Production Realities: Navigating real-world deployment hurdles like Vercel build caching, Prisma generation on serverless environments, and handling deprecated AI model names.
 
-🧾 Prefer invoicing from your AI agent? Get the [Invoiq skill on Agensi]([https://invoiq-jl.vercel.app](https://www.agensi.io/skills/freelancer-invoice-payment-chaser-ngn-usd-gbp)), ledger and payment reminders in NGN, USD & GBP.
+🧾 Prefer invoicing from your AI agent? Get the [Invoiq skill on Agensi]((https://www.agensi.io/skills/freelancer-invoice-payment-chaser-ngn-usd-gbp)), ledger and payment reminders in NGN, USD & GBP.
